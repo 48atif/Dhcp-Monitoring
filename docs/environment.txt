@@ -1,0 +1,6 @@
+DHCP Monitoring Project - Fedora Environment
+Sat Dec  5 06:21:27 PM +06 2026
+Fedora release 44 (Forty Four)
+7.3.6-200.fc44.x86_64
+3.0.5
+ip utility, iproute2-6.17.0, libbpf 1.6.3
